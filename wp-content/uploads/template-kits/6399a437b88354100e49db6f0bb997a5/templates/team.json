@@ -1,0 +1,1320 @@
+{
+    "version": "0.4",
+    "title": "Team",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "2b3e94f1",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "background_background": "classic",
+                "__globals__": {
+                    "background_color": "globals\/colors?id=d31ca9d"
+                }
+            },
+            "elements": [
+                {
+                    "id": "5e76cb2",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "70c7e7b8",
+                            "settings": {
+                                "view": "inline",
+                                "icon_list": [
+                                    {
+                                        "text": "Home",
+                                        "selected_icon": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "_id": "fbabd75"
+                                    },
+                                    {
+                                        "text": "List Item #2",
+                                        "selected_icon": {
+                                            "value": "fas fa-chevron-right",
+                                            "library": "fa-solid"
+                                        },
+                                        "_id": "c2253c7",
+                                        "__dynamic__": {
+                                            "text": "[elementor-tag id=\"42055ff\" name=\"post-title\" settings=\"%7B%7D\"]"
+                                        }
+                                    }
+                                ],
+                                "icon_size": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "icon_typography_typography": "globals\/typography?id=2677086",
+                                    "icon_color": "globals\/colors?id=8297675"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "icon-list",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "281b1d12",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "background_background": "classic",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/salesperson-at-car-dealership.jpg",
+                    "id": 292
+                },
+                "background_overlay_position": "top center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "cover",
+                "padding": {
+                    "unit": "em",
+                    "top": "8",
+                    "right": "0",
+                    "bottom": "8",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=5119775"
+                }
+            },
+            "elements": [
+                {
+                    "id": "e851ad2",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "6e7df069",
+                            "settings": {
+                                "title": "Add Your Heading Text Here",
+                                "header_size": "h1",
+                                "__dynamic__": {
+                                    "title": "[elementor-tag id=\"37ee5a7\" name=\"post-title\" settings=\"%7B%7D\"]"
+                                },
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "4ed79cb0",
+            "settings": {
+                "layout": "full_width",
+                "gap": "custom",
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "structure": "20",
+                "background_background": "gradient",
+                "background_color_stop": {
+                    "unit": "%",
+                    "size": 40,
+                    "sizes": []
+                },
+                "background_color_b_stop": {
+                    "unit": "%",
+                    "size": 0,
+                    "sizes": []
+                },
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 115,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "0",
+                    "bottom": "2",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=5119775",
+                    "background_color_b": "globals\/colors?id=d31ca9d"
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "3",
+                    "right": "0",
+                    "bottom": "3",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "content_position": "middle"
+            },
+            "elements": [
+                {
+                    "id": "53984791",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 50,
+                        "_inline_size_tablet": 50
+                    },
+                    "elements": [
+                        {
+                            "id": "1dec9f45",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/salesperson-workin-at-car-dealership.jpg",
+                                    "id": 314
+                                },
+                                "image_size": "full",
+                                "image_custom_dimension": {
+                                    "width": "500",
+                                    "height": "500"
+                                },
+                                "_mask_switch": "yes",
+                                "_mask_shape": "custom",
+                                "_mask_image": {
+                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/masking_3.png",
+                                    "id": 299
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "bfb1ea0",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 50,
+                        "padding": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        },
+                        "_inline_size_tablet": 50,
+                        "align": "flex-start",
+                        "padding_tablet": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "z_index_tablet": 9
+                    },
+                    "elements": [
+                        {
+                            "id": "1fe434e0",
+                            "settings": {
+                                "title": "About Team",
+                                "header_size": "h6",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "5",
+                                    "bottom": "5",
+                                    "left": "5",
+                                    "isLinked": true
+                                },
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "px",
+                                    "size": 550,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "536a93e2",
+                            "settings": {
+                                "title": "It takes two flints to make a fire.",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "5",
+                                    "bottom": "5",
+                                    "left": "5",
+                                    "isLinked": true
+                                },
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "px",
+                                    "size": 550,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "13780963",
+                            "settings": {
+                                "editor": "<p>Nunc eleifend aliquam gravida dis curabitur sapien magna tortor. Magna sed nisi elit quam venenatis. Montes magna tristique commodo ligula eleifend.<\/p>",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "5",
+                                    "bottom": "5",
+                                    "left": "5",
+                                    "isLinked": true
+                                },
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "px",
+                                    "size": 550,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "28f2aaa0",
+                            "settings": {
+                                "text": "Discover More",
+                                "size": "md",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "5",
+                                    "right": "5",
+                                    "bottom": "5",
+                                    "left": "5",
+                                    "isLinked": true
+                                },
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "px",
+                                    "size": 550,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "1ccfcc92",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "0",
+                    "bottom": "5",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "em",
+                    "top": "3",
+                    "right": "0",
+                    "bottom": "3",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "9e542e6",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "67903432",
+                            "settings": {
+                                "title": "Our Leader",
+                                "header_size": "h6",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "6c28ca11",
+                            "settings": {
+                                "title": "Awesome People's Behind Us",
+                                "align": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "69dcf7da",
+                            "settings": {
+                                "_ob_bbad_inner_width": "100%",
+                                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                                "_ob_glider_nav_pos_x_next_alt": "0%",
+                                "structure": "30"
+                            },
+                            "elements": [
+                                {
+                                    "id": "4d0281c5",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "708f2ad6",
+                                            "settings": {
+                                                "_skin": "bdt-band",
+                                                "photo": {
+                                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/confident-serious-entrepreneur-e1623128260668.jpg",
+                                                    "id": 277
+                                                },
+                                                "name": "Timothy J Ring",
+                                                "role": "Founder and CEO",
+                                                "description_text": "",
+                                                "social_link_list": [
+                                                    {
+                                                        "social_link": "http:\/\/www.facebook.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-facebook-f",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Facebook",
+                                                        "_id": "44d71ff"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.twitter.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-twitter",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Twitter",
+                                                        "_id": "ab94d02"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.linkedin.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-linkedin-in",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Linkedin",
+                                                        "_id": "5fd41b6"
+                                                    }
+                                                ],
+                                                "bdt_calm_calm_overlay_color": "#08003C96",
+                                                "band_item_background_color": "#08003C",
+                                                "band_overlay_color": "#08003CD6",
+                                                "photo_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "name_color": "#FFFFFF",
+                                                "name_typography_typography": "custom",
+                                                "name_typography_font_family": "Roboto",
+                                                "name_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": 21,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_weight": "400",
+                                                "name_bottom_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "_background_background": "classic",
+                                                "_background_color": "#08003C",
+                                                "__globals__": {
+                                                    "_background_color": "globals\/colors?id=5119775",
+                                                    "bdt_calm_calm_overlay_color": "",
+                                                    "band_item_background_color": "globals\/colors?id=d31ca9d",
+                                                    "band_overlay_color": "",
+                                                    "name_typography_typography": "",
+                                                    "name_color": "globals\/colors?id=ad83e80",
+                                                    "role_typography_typography": "globals\/typography?id=2677086",
+                                                    "role_color": "globals\/colors?id=ad83e80",
+                                                    "band_icon_background": "globals\/colors?id=ad83e80",
+                                                    "icon_color": "globals\/colors?id=8297675",
+                                                    "icon_hover_color": "globals\/colors?id=ad83e80"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "bdt-member",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "6cee8ec5",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "2ccf4b20",
+                                            "settings": {
+                                                "_skin": "bdt-band",
+                                                "photo": {
+                                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/power-and-success--e1623128298822.jpg",
+                                                    "id": 279
+                                                },
+                                                "name": "Emmanuel C Ward",
+                                                "role": "Manager",
+                                                "description_text": "",
+                                                "social_link_list": [
+                                                    {
+                                                        "social_link": "http:\/\/www.facebook.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-facebook-f",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Facebook",
+                                                        "_id": "44d71ff"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.twitter.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-twitter",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Twitter",
+                                                        "_id": "ab94d02"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.linkedin.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-linkedin-in",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Linkedin",
+                                                        "_id": "5fd41b6"
+                                                    }
+                                                ],
+                                                "bdt_calm_calm_overlay_color": "#08003C96",
+                                                "band_item_background_color": "#08003C",
+                                                "band_overlay_color": "#08003CD6",
+                                                "photo_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "name_color": "#FFFFFF",
+                                                "name_typography_typography": "custom",
+                                                "name_typography_font_family": "Roboto",
+                                                "name_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": 21,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_weight": "400",
+                                                "name_bottom_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "_background_background": "classic",
+                                                "_background_color": "#08003C",
+                                                "__globals__": {
+                                                    "_background_color": "globals\/colors?id=5119775",
+                                                    "bdt_calm_calm_overlay_color": "",
+                                                    "band_item_background_color": "globals\/colors?id=d31ca9d",
+                                                    "band_overlay_color": "",
+                                                    "name_typography_typography": "",
+                                                    "name_color": "globals\/colors?id=ad83e80",
+                                                    "role_typography_typography": "globals\/typography?id=2677086",
+                                                    "role_color": "globals\/colors?id=ad83e80",
+                                                    "band_icon_background": "globals\/colors?id=ad83e80",
+                                                    "icon_color": "globals\/colors?id=8297675",
+                                                    "icon_hover_color": "globals\/colors?id=ad83e80"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "bdt-member",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "639e9112",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "2e446ca8",
+                                            "settings": {
+                                                "_skin": "bdt-band",
+                                                "photo": {
+                                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/afro-american-business-woman-e1623128216270.jpg",
+                                                    "id": 287
+                                                },
+                                                "name": "Jane S Richardson",
+                                                "role": "Accounting",
+                                                "description_text": "",
+                                                "social_link_list": [
+                                                    {
+                                                        "social_link": "http:\/\/www.facebook.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-facebook-f",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Facebook",
+                                                        "_id": "44d71ff"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.twitter.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-twitter",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Twitter",
+                                                        "_id": "ab94d02"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.linkedin.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-linkedin-in",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Linkedin",
+                                                        "_id": "5fd41b6"
+                                                    }
+                                                ],
+                                                "bdt_calm_calm_overlay_color": "#08003C96",
+                                                "band_item_background_color": "#08003C",
+                                                "band_overlay_color": "#08003CD6",
+                                                "photo_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "name_color": "#FFFFFF",
+                                                "name_typography_typography": "custom",
+                                                "name_typography_font_family": "Roboto",
+                                                "name_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": 21,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_weight": "400",
+                                                "name_bottom_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "_background_background": "classic",
+                                                "_background_color": "#08003C",
+                                                "__globals__": {
+                                                    "_background_color": "globals\/colors?id=5119775",
+                                                    "bdt_calm_calm_overlay_color": "",
+                                                    "band_item_background_color": "globals\/colors?id=d31ca9d",
+                                                    "band_overlay_color": "",
+                                                    "name_typography_typography": "",
+                                                    "name_color": "globals\/colors?id=ad83e80",
+                                                    "role_typography_typography": "globals\/typography?id=2677086",
+                                                    "role_color": "globals\/colors?id=ad83e80",
+                                                    "band_icon_background": "globals\/colors?id=ad83e80",
+                                                    "icon_color": "globals\/colors?id=8297675",
+                                                    "icon_hover_color": "globals\/colors?id=ad83e80"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "bdt-member",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        },
+                        {
+                            "id": "29b64579",
+                            "settings": {
+                                "_ob_bbad_inner_width": "100%",
+                                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                                "_ob_glider_nav_pos_x_next_alt": "0%",
+                                "structure": "30"
+                            },
+                            "elements": [
+                                {
+                                    "id": "382c961f",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "11bc0c67",
+                                            "settings": {
+                                                "_skin": "bdt-band",
+                                                "photo": {
+                                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/digital-age-businessman--e1623127879434.jpg",
+                                                    "id": 276
+                                                },
+                                                "name": "Thomas C Pegues",
+                                                "role": "Sales Manager",
+                                                "description_text": "",
+                                                "social_link_list": [
+                                                    {
+                                                        "social_link": "http:\/\/www.facebook.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-facebook-f",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Facebook",
+                                                        "_id": "44d71ff"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.twitter.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-twitter",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Twitter",
+                                                        "_id": "ab94d02"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.linkedin.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-linkedin-in",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Linkedin",
+                                                        "_id": "5fd41b6"
+                                                    }
+                                                ],
+                                                "bdt_calm_calm_overlay_color": "#08003C96",
+                                                "band_item_background_color": "#08003C",
+                                                "band_overlay_color": "#08003CD6",
+                                                "photo_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "name_color": "#FFFFFF",
+                                                "name_typography_typography": "custom",
+                                                "name_typography_font_family": "Roboto",
+                                                "name_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": 21,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_weight": "400",
+                                                "name_bottom_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "_background_background": "classic",
+                                                "_background_color": "#08003C",
+                                                "__globals__": {
+                                                    "_background_color": "globals\/colors?id=5119775",
+                                                    "bdt_calm_calm_overlay_color": "",
+                                                    "band_item_background_color": "globals\/colors?id=d31ca9d",
+                                                    "band_overlay_color": "",
+                                                    "name_typography_typography": "",
+                                                    "name_color": "globals\/colors?id=ad83e80",
+                                                    "role_typography_typography": "globals\/typography?id=2677086",
+                                                    "role_color": "globals\/colors?id=ad83e80",
+                                                    "band_icon_background": "globals\/colors?id=ad83e80",
+                                                    "icon_color": "globals\/colors?id=8297675",
+                                                    "icon_hover_color": "globals\/colors?id=ad83e80"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "bdt-member",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "8fbbbfa",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5cca8162",
+                                            "settings": {
+                                                "_skin": "bdt-band",
+                                                "photo": {
+                                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/young-asian-businesswoman-hold-with-notebook-computer-e1623128181638.jpg",
+                                                    "id": 283
+                                                },
+                                                "name": "Mae C Saunders",
+                                                "role": "Sales",
+                                                "description_text": "",
+                                                "social_link_list": [
+                                                    {
+                                                        "social_link": "http:\/\/www.facebook.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-facebook-f",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Facebook",
+                                                        "_id": "44d71ff"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.twitter.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-twitter",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Twitter",
+                                                        "_id": "ab94d02"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.linkedin.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-linkedin-in",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Linkedin",
+                                                        "_id": "5fd41b6"
+                                                    }
+                                                ],
+                                                "bdt_calm_calm_overlay_color": "#08003C96",
+                                                "band_item_background_color": "#08003C",
+                                                "band_overlay_color": "#08003CD6",
+                                                "photo_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "name_color": "#FFFFFF",
+                                                "name_typography_typography": "custom",
+                                                "name_typography_font_family": "Roboto",
+                                                "name_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": 21,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_weight": "400",
+                                                "name_bottom_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "_background_background": "classic",
+                                                "_background_color": "#08003C",
+                                                "__globals__": {
+                                                    "_background_color": "globals\/colors?id=5119775",
+                                                    "bdt_calm_calm_overlay_color": "",
+                                                    "band_item_background_color": "globals\/colors?id=d31ca9d",
+                                                    "band_overlay_color": "",
+                                                    "name_typography_typography": "",
+                                                    "name_color": "globals\/colors?id=ad83e80",
+                                                    "role_typography_typography": "globals\/typography?id=2677086",
+                                                    "role_color": "globals\/colors?id=ad83e80",
+                                                    "band_icon_background": "globals\/colors?id=ad83e80",
+                                                    "icon_color": "globals\/colors?id=8297675",
+                                                    "icon_hover_color": "globals\/colors?id=ad83e80"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "bdt-member",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "543de22",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "7fee4f29",
+                                            "settings": {
+                                                "_skin": "bdt-band",
+                                                "photo": {
+                                                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/happy-young-businesswoman-in-suit-looking-at-camera-with-crossed-arms-isolated-on-white-e1623128154534.jpg",
+                                                    "id": 282
+                                                },
+                                                "name": "Lila J Trujillo",
+                                                "role": "Sales",
+                                                "description_text": "",
+                                                "social_link_list": [
+                                                    {
+                                                        "social_link": "http:\/\/www.facebook.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-facebook-f",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Facebook",
+                                                        "_id": "44d71ff"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.twitter.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-twitter",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Twitter",
+                                                        "_id": "ab94d02"
+                                                    },
+                                                    {
+                                                        "social_link": "http:\/\/www.linkedin.com\/bdthemes\/",
+                                                        "social_share_icon": {
+                                                            "value": "fab fa-linkedin-in",
+                                                            "library": "fa-brands"
+                                                        },
+                                                        "social_link_title": "Linkedin",
+                                                        "_id": "5fd41b6"
+                                                    }
+                                                ],
+                                                "bdt_calm_calm_overlay_color": "#08003C96",
+                                                "band_item_background_color": "#08003C",
+                                                "band_overlay_color": "#08003CD6",
+                                                "photo_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "name_color": "#FFFFFF",
+                                                "name_typography_typography": "custom",
+                                                "name_typography_font_family": "Roboto",
+                                                "name_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": 21,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": 14,
+                                                    "sizes": []
+                                                },
+                                                "name_typography_font_weight": "400",
+                                                "name_bottom_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "_background_background": "classic",
+                                                "_background_color": "#08003C",
+                                                "__globals__": {
+                                                    "_background_color": "globals\/colors?id=5119775",
+                                                    "bdt_calm_calm_overlay_color": "",
+                                                    "band_item_background_color": "globals\/colors?id=d31ca9d",
+                                                    "band_overlay_color": "",
+                                                    "name_typography_typography": "",
+                                                    "name_color": "globals\/colors?id=ad83e80",
+                                                    "role_typography_typography": "globals\/typography?id=2677086",
+                                                    "role_color": "globals\/colors?id=ad83e80",
+                                                    "band_icon_background": "globals\/colors?id=ad83e80",
+                                                    "icon_color": "globals\/colors?id=8297675",
+                                                    "icon_hover_color": "globals\/colors?id=ad83e80"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "bdt-member",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "571ae9c",
+            "settings": {
+                "_ob_glider_nav_pos_y_alt": "50% - 25px",
+                "_ob_glider_nav_pos_x_prev_alt": "0%",
+                "_ob_glider_nav_pos_x_next_alt": "0%",
+                "structure": "20",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/demo.moxcreative.com\/autokit\/wp-content\/uploads\/sites\/41\/2021\/06\/salesperson-working-at-car-dealership.jpg",
+                    "id": 318
+                },
+                "background_position": "center center",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "gradient",
+                "background_overlay_color": "#080133DB",
+                "background_overlay_color_stop": {
+                    "unit": "%",
+                    "size": 55,
+                    "sizes": []
+                },
+                "background_overlay_color_b": "#08003C75",
+                "background_overlay_color_b_stop": {
+                    "unit": "%",
+                    "size": 0,
+                    "sizes": []
+                },
+                "background_overlay_gradient_angle": {
+                    "unit": "deg",
+                    "size": 115,
+                    "sizes": []
+                },
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "em",
+                    "top": "5",
+                    "right": "0",
+                    "bottom": "5",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_overlay_color": "",
+                    "background_overlay_color_b": ""
+                },
+                "padding_mobile": {
+                    "unit": "em",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "3474e52f",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 60,
+                        "padding": {
+                            "unit": "em",
+                            "top": "2",
+                            "right": "2",
+                            "bottom": "2",
+                            "left": "2",
+                            "isLinked": true
+                        },
+                        "background_background": "classic",
+                        "background_color_stop": {
+                            "unit": "%",
+                            "size": 88,
+                            "sizes": []
+                        },
+                        "background_color_b": "#0F055200",
+                        "background_color_b_stop": {
+                            "unit": "%",
+                            "size": 0,
+                            "sizes": []
+                        },
+                        "background_gradient_angle": {
+                            "unit": "deg",
+                            "size": 115,
+                            "sizes": []
+                        },
+                        "background_overlay_background": "gradient",
+                        "background_overlay_color_stop": {
+                            "unit": "%",
+                            "size": 70,
+                            "sizes": []
+                        },
+                        "background_overlay_color_b": "#F2295B00",
+                        "background_overlay_color_b_stop": {
+                            "unit": "%",
+                            "size": 0,
+                            "sizes": []
+                        },
+                        "background_overlay_gradient_angle": {
+                            "unit": "deg",
+                            "size": 115,
+                            "sizes": []
+                        },
+                        "background_overlay_opacity": {
+                            "unit": "px",
+                            "size": 0,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "background_color_b": "",
+                            "background_color": "",
+                            "background_overlay_color": ""
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "3c830884",
+                            "settings": {
+                                "title": "Join Us",
+                                "header_size": "h6"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1442ada7",
+                            "settings": {
+                                "title": "Have a passion for automotive?",
+                                "header_size": "h1"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "12f4cf65",
+                            "settings": {
+                                "title": "Let's join our team and get the benefit",
+                                "header_size": "h3"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "6a48f3f5",
+                            "settings": {
+                                "text": "Open Position",
+                                "size": "md"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "791d9763",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 40,
+                        "hide_mobile": "hidden-phone"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_header_footer"
+    }
+}
